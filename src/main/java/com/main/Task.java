@@ -31,7 +31,7 @@ public class Task {
     }
 
     public void getTask(int i) {
-        System.out.println("Tarefa Nº" + i + ") " + getTitle());
+        System.out.println("Tarefa Nº " + i + ") " + getTitle());
         System.out.println("Descrição:\n" + getDesc());
         System.out.println("Autor:\n" + getAuthor());
         System.out.println("Status:\n" + getStatus());
